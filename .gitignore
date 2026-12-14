@@ -1,0 +1,19 @@
+# Сборка
+target/
+out/
+
+# IDE
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Локальная конфигурация (в репозитории лежит только config.properties.example)
+config.properties
+
+# Файлы БД и логи, создаются при запуске
+data/*.db
+data/*.trace.db
+logs/*.log
+logs/*.lck
